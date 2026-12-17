@@ -16,9 +16,10 @@ app.use('/api/fabricantes', fabricantesRoutes);
 app.use(express.static(path.join(__dirname, '../frontend/dist')));
 
 // Cualquier otra ruta devuelve el index.html de React/Vite
-app.get('*', (req, res) => {
+app.use((req, res) => {
   res.sendFile(path.join(__dirname, '../frontend/dist/index.html'));
 });
+
 
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
