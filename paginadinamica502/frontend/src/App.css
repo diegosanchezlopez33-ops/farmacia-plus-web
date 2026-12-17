@@ -1,0 +1,492 @@
+
+/* =====================================
+   MI TIENDA CEYTEM - FARMACIA
+   DISEÑO PROFESIONAL
+   AZUL MARINO Y TURQUESA
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #F2F5F8;
+  color: #263B50;
+  line-height: 1.7;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido-principal {
+  flex: 1;
+}
+
+.apartado {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 45px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(24, 49, 83, 0.07);
+}
+
+.apartado h1 {
+  color: #183153;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.apartado h2 {
+  color: #183153;
+  font-size: 29px;
+  margin: 20px 0;
+}
+
+.apartado h3 {
+  color: #20A4A8;
+  font-size: 21px;
+  margin: 25px 0 10px;
+}
+
+.apartado p {
+  color: #657386;
+  margin-bottom: 18px;
+  font-size: 16px;
+}
+
+.apartado ul {
+  padding-left: 25px;
+  color: #526477;
+  margin-bottom: 20px;
+}
+
+.apartado li {
+  margin-bottom: 8px;
+}
+
+/* =====================================
+   ENCABEZADO Y NAVEGACIÓN
+===================================== */
+
+.encabezado {
+  width: 100%;
+  background: #183153;
+  padding: 18px 5%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.13);
+  position: relative;
+  z-index: 100;
+}
+
+.header-contenedor {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.logo-farmacia {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-icono {
+  width: 55px;
+  height: 55px;
+  background: #FFFFFF;
+  color: #183153;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.logo-farmacia h1 {
+  color: #FFFFFF;
+  font-size: 21px;
+  line-height: 1.3;
+}
+
+.logo-farmacia p {
+  color: #D9F3F2;
+  font-size: 12px;
+}
+
+.menu-principal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.menu-principal > a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.menu-principal > a:hover {
+  background: #20A4A8;
+}
+
+.boton-admin {
+  background: #20A4A8;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.boton-admin:hover {
+  background: #16868A;
+}
+
+.administracion {
+  position: relative;
+}
+
+.menu-desplegable {
+  position: absolute;
+  right: 0;
+  top: 43px;
+  width: 175px;
+  background: #FFFFFF;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+}
+
+.menu-desplegable a {
+  display: block;
+  padding: 12px;
+  text-decoration: none;
+  color: #183153;
+}
+
+.menu-desplegable a:hover {
+  background: #E5F5F5;
+}
+
+/* =====================================
+   INICIO
+===================================== */
+
+#inicio {
+  background: #FFFFFF;
+  padding: 0;
+  overflow: hidden;
+}
+
+#inicio > center {
+  background: linear-gradient(135deg, #183153, #10243D);
+  padding: 75px 25px;
+}
+
+#inicio > center h1,
+#inicio > center h2 {
+  color: #FFFFFF;
+}
+
+#inicio > p {
+  text-align: center;
+  max-width: 800px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+#inicio img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 15px;
+}
+
+#inicio > a {
+  display: table;
+  margin: 25px auto 45px;
+}
+
+/* =====================================
+   BOTONES Y ENLACES
+===================================== */
+
+.apartado a {
+  color: #20A4A8;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.apartado a:hover {
+  color: #183153;
+}
+
+.apartado button {
+  background: #20A4A8;
+  color: #FFFFFF;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apartado button:hover {
+  background: #16868A;
+  transform: translateY(-2px);
+}
+
+.btn-principal {
+  display: inline-block;
+  background: #20A4A8;
+  color: #FFFFFF !important;
+  text-decoration: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+}
+
+/* =====================================
+   FORMULARIOS
+===================================== */
+
+form {
+  max-width: 750px;
+  margin: 30px auto;
+  background: #F2F5F8;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #183153;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea,
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #D5E0E9;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  background: #FFFFFF;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+input:focus,
+textarea:focus {
+  border-color: #20A4A8;
+  box-shadow: 0 0 0 3px rgba(32, 164, 168, 0.12);
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* =====================================
+   UBICACIÓN Y MAPA
+===================================== */
+
+.ubicacion {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.ubicacion h3 {
+  font-size: 25px;
+}
+
+.mapa-contenedor {
+  width: 100%;
+  height: 350px;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.mapa-contenedor iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* =====================================
+   GALERÍA
+===================================== */
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(24, 49, 83, 0.1);
+  transition: 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.03);
+}
+
+/* =====================================
+   TARJETAS Y CONTENIDO
+===================================== */
+
+.productos-grid,
+.servicios-grid,
+.fabricantes-grid,
+.testimonios-grid,
+.categorias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.producto-card,
+.servicio-card,
+.fabricante-card,
+.testimonio-card,
+.categoria-card {
+  background: #FFFFFF;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(24, 49, 83, 0.07);
+  transition: 0.3s;
+}
+
+.producto-card:hover,
+.servicio-card:hover,
+.fabricante-card:hover,
+.testimonio-card:hover,
+.categoria-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(32, 164, 168, 0.15);
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+footer {
+  width: 100%;
+  background: #10243D;
+  color: #FFFFFF;
+  padding: 35px 7%;
+  text-align: center;
+}
+
+footer h2,
+footer h3 {
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+footer p {
+  color: #D9F3F2;
+  margin: 7px 0;
+}
+
+footer a {
+  color: #8FE0DE;
+  text-decoration: none;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .header-contenedor {
+    flex-direction: column;
+  }
+
+  .menu-principal {
+    width: 100%;
+  }
+
+  .apartado {
+    width: 94%;
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-principal {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .menu-principal > a,
+  .boton-admin {
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu-desplegable {
+    position: static;
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .apartado h1 {
+    font-size: 29px;
+  }
+
+  .apartado h2 {
+    font-size: 24px;
+  }
+
+  .mapa-contenedor {
+    height: 260px;
+  }
+
+  form {
+    padding: 20px;
+  }
+}
